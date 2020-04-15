@@ -18,3 +18,7 @@ jika perintah berhasil dibuat seperti gambar diatas,kemudian kita buka browser d
 5. Memasang beberapa komponen UI kedalam aplikasi dengan langkah berikut ini:
 
      * Memasukkan modul komponen Material Desain kedalam modul app.module.ts Buka file app.module.ts dan import modul material desain seperti pada kode program berikut: ![5  import material toolbar](https://user-images.githubusercontent.com/62317026/79180350-e940ee80-7e33-11ea-926a-cf6588c9ce42.png)
+
+     * Modul Toolbar sudah dimasukkan pada tahap pertama. Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini: ![6  mengganti isi app component html](https://user-images.githubusercontent.com/62317026/79289093-9aa65980-7ef2-11ea-9ea0-4ff56656af58.png)
+
+     * Tambahkan CSS pada file app.component.css dengan kode : 
