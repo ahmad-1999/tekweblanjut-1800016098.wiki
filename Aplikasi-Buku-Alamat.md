@@ -57,3 +57,7 @@ secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Ko
 8. Membuat Dialog Konfirmasi Hapus Data, membuat dialog ini dapat dilakukan dengan cara berikut ini :
 
      * Pertama, membuat komponen dialog-konfirmasi menggunakan perintah. ![file](https://user-images.githubusercontent.com/62317026/79303128-575ee180-7f18-11ea-84d0-480e9e92e440.png)
+
+     * Setelah itu, Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts ![file](https://user-images.githubusercontent.com/62317026/79303574-6abe7c80-7f19-11ea-9601-b88dbd3069c9.png)
+
+     * Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog. ![file](https://user-images.githubusercontent.com/62317026/79304230-069cb800-7f1b-11ea-82d6-3f457eecea93.png)
