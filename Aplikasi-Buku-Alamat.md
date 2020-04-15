@@ -116,4 +116,4 @@ Buatlah data sample dengan mengeksekusi kode sql berikut ini: INSERT INTO alamat
 
 Maka hasilnya akan seperti dibawah ini: ![s](https://user-images.githubusercontent.com/62317026/79317017-5eddb500-7f2f-11ea-95ce-ebd724b448cd.png)
 
-Lalu push ke github 
+Lalu push ke github ![s](https://user-images.githubusercontent.com/62317026/79319435-83875c00-7f32-11ea-80dd-e33726fd6476.png)
