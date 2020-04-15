@@ -113,3 +113,7 @@ Buatlah data sample dengan mengeksekusi kode sql berikut ini: INSERT INTO alamat
 13. Mendistribusikan Aplikasi ke Website Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah ng build --base-href ./, seperti pada gambar berikut ini: ![11  ng build](https://user-images.githubusercontent.com/62317026/79316248-46b96600-7f2e-11ea-8841-9f88a2b03a55.png)
 
 14. Perintah tersebut akan menciptakan folder dist pada proyek Angular. Lalu pindahkan  folder buku-alamat yang ada di dalam folder dist ke dalam xammp/htdocs. ![s](https://user-images.githubusercontent.com/62317026/79316627-c6dfcb80-7f2e-11ea-8415-cf5f5305d5ce.png)
+
+Maka hasilnya akan seperti dibawah ini: ![s](https://user-images.githubusercontent.com/62317026/79317017-5eddb500-7f2f-11ea-95ce-ebd724b448cd.png)
+
+Lalu push ke github 
