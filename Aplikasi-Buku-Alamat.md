@@ -44,7 +44,7 @@ secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Ko
 
 7. Membuat Dialog Detail Alamat , untuk membuat dialog detail alamat dapat dibuat dengan cara berikut :
 
-     * Pertama masuk ke terminal lalu memasukkan perintah. ![file](https://user-images.githubusercontent.com/62317026/79300315-84a79180-7f10-11ea-9812-d276079080a0.png)
+     * Pertama masuk ke terminal lalu memasukkan perintah. ![file](https://user-images.githubusercontent.com/62317026/79305720-1964bc00-7f1e-11ea-8af8-ac7b0feb3b74.png)
 
      * Kemudian tambahkan kode HTML berikut ini pada detail-alamat.component.html ![file](https://user-images.githubusercontent.com/62317026/79300652-8cb40100-7f11-11ea-8230-54c4563f1566.png)
 
@@ -56,7 +56,7 @@ secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Ko
 
 8. Membuat Dialog Konfirmasi Hapus Data, membuat dialog ini dapat dilakukan dengan cara berikut ini :
 
-     * Pertama, membuat komponen dialog-konfirmasi menggunakan perintah. ![file](https://user-images.githubusercontent.com/62317026/79305720-1964bc00-7f1e-11ea-8af8-ac7b0feb3b74.png)
+     * Pertama, membuat komponen dialog-konfirmasi menggunakan perintah. ![file](https://user-images.githubusercontent.com/62317026/79310142-a65f4380-7f25-11ea-8d3b-7f0d3397b17f.png)
 
      * Setelah itu, Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts ![file](https://user-images.githubusercontent.com/62317026/79303574-6abe7c80-7f19-11ea-9601-b88dbd3069c9.png)
 
@@ -87,3 +87,7 @@ Lalu isi filenya seperti dibawah: ![file](https://user-images.githubusercontent.
 
      * Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Lalu buatlah database baru dengan nama buku_alamat. ![file](https://user-images.githubusercontent.com/62317026/79309152-0ead2580-7f24-11ea-9865-80a47ab5343e.png)
 Buatlah data sample dengan mengeksekusi kode sql berikut ini: INSERT INTO alamat (id, nama, hp, email, alamat, kota, propinsi,kodepos) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456'); ![file](https://user-images.githubusercontent.com/62317026/79309493-97c45c80-7f24-11ea-89d9-13582d06c8e4.png)
+
+     * Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama. ![file](https://user-images.githubusercontent.com/62317026/79310652-7fedd800-7f26-11ea-8ce6-9849dfff2511.png)
+
+     * Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter. ![file](https://user-images.githubusercontent.com/62317026/79311016-03a7c480-7f27-11ea-8081-e46426c738bb.png)
