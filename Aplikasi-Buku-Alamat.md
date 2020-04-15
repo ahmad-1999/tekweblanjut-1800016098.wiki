@@ -21,4 +21,11 @@ jika perintah berhasil dibuat seperti gambar diatas,kemudian kita buka browser d
 
      * Modul Toolbar sudah dimasukkan pada tahap pertama. Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini: ![6  mengganti isi app component html](https://user-images.githubusercontent.com/62317026/79289093-9aa65980-7ef2-11ea-9ea0-4ff56656af58.png)
 
-     * Tambahkan CSS pada file app.component.css dengan kode : 
+     * Tambahkan CSS pada file app.component.css dengan kode : ![file](https://user-images.githubusercontent.com/62317026/79296125-bf0b3180-7f04-11ea-965f-c2dec9e1f32b.png)
+
+     * Tambahkan modul komponen Button, Card, List, dan Icon pada app.module.ts yang ditandai. ![7  menambahkan button, card, list , menu, dan icon](https://user-images.githubusercontent.com/62317026/79296566-01813e00-7f06-11ea-9d29-cb601051ae7b.png)
+
+     * Tambahkan button didalam Toolbar dan membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu kita perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat. Contohnya seperti gambar dibawah ini : ![7  edit html seperti ini](https://user-images.githubusercontent.com/62317026/79296852-c7fd0280-7f06-11ea-92b5-3666e7e0ed92.png)
+
+     * Menambahkan CSS pada app.component.css, .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah. ![8  css](https://user-images.githubusercontent.com/62317026/79297120-70ab6200-7f07-11ea-9f62-57a6087b237b.png)
+
