@@ -107,3 +107,9 @@ Buatlah data sample dengan mengeksekusi kode sql berikut ini: INSERT INTO alamat
      * Tambahkan modul Form pada app.module.ts. ![file](https://user-images.githubusercontent.com/62317026/79314547-fe994400-7f2b-11ea-82fd-d8553e149110.png)
 
      * Buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut: ![file](https://user-images.githubusercontent.com/62317026/79314736-48822a00-7f2c-11ea-82ca-e439cea6a808.png)
+
+     * Buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini: ![file](https://user-images.githubusercontent.com/62317026/79315553-4b314f00-7f2d-11ea-8b3a-0fe0b8b6ace1.png)
+
+13. Mendistribusikan Aplikasi ke Website Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah ng build --base-href ./, seperti pada gambar berikut ini: ![11  ng build](https://user-images.githubusercontent.com/62317026/79316248-46b96600-7f2e-11ea-8841-9f88a2b03a55.png)
+
+14. Perintah tersebut akan menciptakan folder dist pada proyek Angular. Lalu pindahkan  folder buku-alamat yang ada di dalam folder dist ke dalam xammp/htdocs. ![s](https://user-images.githubusercontent.com/62317026/79316627-c6dfcb80-7f2e-11ea-8415-cf5f5305d5ce.png)
