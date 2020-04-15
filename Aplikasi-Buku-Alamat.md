@@ -56,8 +56,34 @@ secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Ko
 
 8. Membuat Dialog Konfirmasi Hapus Data, membuat dialog ini dapat dilakukan dengan cara berikut ini :
 
-     * Pertama, membuat komponen dialog-konfirmasi menggunakan perintah. ![file](https://user-images.githubusercontent.com/62317026/79303128-575ee180-7f18-11ea-84d0-480e9e92e440.png)
+     * Pertama, membuat komponen dialog-konfirmasi menggunakan perintah. ![file](https://user-images.githubusercontent.com/62317026/79305720-1964bc00-7f1e-11ea-8af8-ac7b0feb3b74.png)
 
      * Setelah itu, Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts ![file](https://user-images.githubusercontent.com/62317026/79303574-6abe7c80-7f19-11ea-9601-b88dbd3069c9.png)
 
      * Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog. ![file](https://user-images.githubusercontent.com/62317026/79304230-069cb800-7f1b-11ea-82d6-3f457eecea93.png)
+
+     * Tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html ![file](https://user-images.githubusercontent.com/62317026/79305055-d229fb80-7f1c-11ea-9b62-8f491a38c45e.png)
+
+     * Menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus! ![file](https://user-images.githubusercontent.com/62317026/79305326-65633100-7f1d-11ea-97f1-84ce68888c20.png)
+
+9. Membuat API menggunakan Codeigniter, untuk membuat API menggunakan Condeigniter dapat dilakukan dengan beberapa cara berikut ini :
+
+     * Pertama, seperti yang ada modul Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3 .
+
+     * Kemudian, Ekstraks file aplikasi dan pindahkan pada folder htdocs pada XAMPP. lalu ubah nama folder menjadi rest-api. ![file](https://user-images.githubusercontent.com/62317026/79306003-9db73f00-7f1e-11ea-9f64-820bb17f3e08.png)
+Lalu isi filenya seperti dibawah: ![file](https://user-images.githubusercontent.com/62317026/79306284-27670c80-7f1f-11ea-92be-5dc1e71ee0d8.png)
+
+10. Mengatur Koneksi HTTP Angular, dapat dilakukan dengan cara berikut ini :
+
+     * Pertama, kita perlu untuk memasang modul HTTP pada app.module.ts ![file](https://user-images.githubusercontent.com/62317026/79306607-b7a55180-7f1f-11ea-8fc2-413c490f4592.png)
+
+     * Berikutnya adalah membuat api.service.ts dengan menjalankan perintah ng g service api pada terminal.Perintah akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. ![file](https://user-images.githubusercontent.com/62317026/79307049-77929e80-7f20-11ea-948c-9d1dcb954ee8.png)
+
+     * Kemudian update kode pada file dan membuat fungsi api.service.ts ![file](https://user-images.githubusercontent.com/62317026/79307765-9d6c7300-7f21-11ea-8aed-62677690e172.png)
+
+     * Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan apakah sudah OK. ![file](https://user-images.githubusercontent.com/62317026/79309052-ddccf080-7f23-11ea-8dd0-7afd8a4208b3.png)
+
+11. Menampilkan Data Server, Kali ini kita akan menampilkan data yang bersumber dari server dan menampilkannya pada aplikasi angular. Namun sebelum itu kita harus meyediakan data pada API, hal itu dapat dilakukan dengan mengikuti langkah berikut : 
+
+     * Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Lalu buatlah database baru dengan nama buku_alamat. ![file](https://user-images.githubusercontent.com/62317026/79309152-0ead2580-7f24-11ea-9865-80a47ab5343e.png)
+Buatlah data sample dengan mengeksekusi kode sql berikut ini: INSERT INTO alamat (id, nama, hp, email, alamat, kota, propinsi,kodepos) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456'); ![file](https://user-images.githubusercontent.com/62317026/79309493-97c45c80-7f24-11ea-89d9-13582d06c8e4.png)
