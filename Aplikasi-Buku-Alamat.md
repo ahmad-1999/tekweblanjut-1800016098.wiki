@@ -91,3 +91,19 @@ Buatlah data sample dengan mengeksekusi kode sql berikut ini: INSERT INTO alamat
      * Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama. ![file](https://user-images.githubusercontent.com/62317026/79310652-7fedd800-7f26-11ea-8ce6-9849dfff2511.png)
 
      * Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter. ![file](https://user-images.githubusercontent.com/62317026/79311016-03a7c480-7f27-11ea-8081-e46426c738bb.png)
+
+12. Menambah, menampilkan, memperbarui dan menghapus data. Pada sistem aplikasi buku-alamat :
+
+     * Pertama, buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini: ![file](https://user-images.githubusercontent.com/62317026/79312384-04d9f100-7f29-11ea-80eb-3d2af7db75d7.png)
+
+     * Edit app.compomponent.ts ![file](https://user-images.githubusercontent.com/62317026/79312962-de688580-7f29-11ea-9593-2847cc5aa378.png)
+
+     * Lengkapi kode pada app.component.html seperti dibawah ini. ![file](https://user-images.githubusercontent.com/62317026/79313405-79f9f600-7f2a-11ea-8216-312dc108ab5e.png)
+
+     * Buka file tambah-alamat.component.ts. Sesuaikan kode terhadap seperti gambar berikut: ![file](https://user-images.githubusercontent.com/62317026/79313637-d3622500-7f2a-11ea-85a0-8be354b58128.png)
+
+     * Buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini: ![file](https://user-images.githubusercontent.com/62317026/79313773-0c01fe80-7f2b-11ea-8da6-0ea5e874940b.png)
+
+     * Tambahkan modul Form pada app.module.ts. ![file](https://user-images.githubusercontent.com/62317026/79314547-fe994400-7f2b-11ea-82fd-d8553e149110.png)
+
+     * Buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut: ![file](https://user-images.githubusercontent.com/62317026/79314736-48822a00-7f2c-11ea-82ca-e439cea6a808.png)
