@@ -46,4 +46,6 @@ secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Ko
 
      * Pertama masuk ke terminal lalu memasukkan perintah. ![file](https://user-images.githubusercontent.com/62317026/79300315-84a79180-7f10-11ea-9812-d276079080a0.png)
 
-     * Kemudian tambahkan kode HTML berikut ini pada detail-alamat.component.html 
+     * Kemudian tambahkan kode HTML berikut ini pada detail-alamat.component.html ![file](https://user-images.githubusercontent.com/62317026/79300652-8cb40100-7f11-11ea-8230-54c4563f1566.png)
+
+     * Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts ![file](https://user-images.githubusercontent.com/62317026/79300826-106ded80-7f12-11ea-92c0-83693f2a8a48.png) 
