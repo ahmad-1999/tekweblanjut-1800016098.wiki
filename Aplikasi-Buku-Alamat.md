@@ -33,7 +33,7 @@ jika perintah berhasil dibuat seperti gambar diatas,kemudian kita buka browser d
 
      * Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts. ![file](https://user-images.githubusercontent.com/62317026/79298081-3becda00-7f0a-11ea-9481-a846fab57bdb.png)
 
-     * Membuat Component baru untuk membuat desain dialog dengan perintah. ![10  component tmbah alamat](https://user-images.githubusercontent.com/62317026/79298322-02689e80-7f0b-11ea-9ff7-a6e9aae1f6e3.png)  
+     * Membuat Component baru untuk membuat desain dialog dengan perintah. ![file](https://user-images.githubusercontent.com/62317026/79303355-e3710900-7f18-11ea-9f93-efdf9f3cc81b.png)  
 secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut sepert kode yang saya tendai pada gambar berikut: ![10  component tmbah alamat](https://user-images.githubusercontent.com/62317026/79298689-0cd76800-7f0c-11ea-9402-7645fec28115.png)
 
      * Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut: ![10  component tmbah alamat](https://user-images.githubusercontent.com/62317026/79298979-e9f98380-7f0c-11ea-960d-394c1dde4e99.png)
@@ -49,3 +49,11 @@ secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Ko
      * Kemudian tambahkan kode HTML berikut ini pada detail-alamat.component.html ![file](https://user-images.githubusercontent.com/62317026/79300652-8cb40100-7f11-11ea-8230-54c4563f1566.png)
 
      * Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts ![file](https://user-images.githubusercontent.com/62317026/79300826-106ded80-7f12-11ea-92c0-83693f2a8a48.png) 
+
+     * Lalu tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog ![file](https://user-images.githubusercontent.com/62317026/79302052-6728f680-7f15-11ea-97e5-02b96561c977.png)
+
+     * Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu yang ada pada app.component.html ![file](https://user-images.githubusercontent.com/62317026/79302452-9ee46e00-7f16-11ea-94d3-a5d433cbe886.png)
+
+8. Membuat Dialog Konfirmasi Hapus Data, membuat dialog ini dapat dilakukan dengan cara berikut ini :
+
+     * Pertama, membuat komponen dialog-konfirmasi menggunakan perintah. ![file](https://user-images.githubusercontent.com/62317026/79303128-575ee180-7f18-11ea-84d0-480e9e92e440.png)
