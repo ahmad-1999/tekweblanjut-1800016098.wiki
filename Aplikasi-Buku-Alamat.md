@@ -37,3 +37,13 @@ jika perintah berhasil dibuat seperti gambar diatas,kemudian kita buka browser d
 secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut sepert kode yang saya tendai pada gambar berikut: ![10  component tmbah alamat](https://user-images.githubusercontent.com/62317026/79298689-0cd76800-7f0c-11ea-9402-7645fec28115.png)
 
      * Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut: ![10  component tmbah alamat](https://user-images.githubusercontent.com/62317026/79298979-e9f98380-7f0c-11ea-960d-394c1dde4e99.png)
+
+     * Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts. ![file](https://user-images.githubusercontent.com/62317026/79299403-27aadc00-7f0e-11ea-8054-3629ce1e871f.png)
+
+     * Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. ![file](https://user-images.githubusercontent.com/62317026/79299776-16160400-7f0f-11ea-9793-7ed0459458e0.png)
+
+7. Membuat Dialog Detail Alamat , untuk membuat dialog detail alamat dapat dibuat dengan cara berikut :
+
+     * Pertama masuk ke terminal lalu memasukkan perintah. ![file](https://user-images.githubusercontent.com/62317026/79300315-84a79180-7f10-11ea-9812-d276079080a0.png)
+
+     * Kemudian tambahkan kode HTML berikut ini pada detail-alamat.component.html 
